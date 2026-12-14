@@ -73,22 +73,57 @@
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
           navLinks.forEach((link) => {
             link.classList.toggle('active', link.hash === '#' + entry.target.id);
           });
         }
       });
     }, { rootMargin: '-35% 0px -55% 0px' });
-    sections.forEach((section) => observer.observe(section));
+    sections.forEach((section) => { section.classList.add('reveal'); observer.observe(section); });
   }
 
+  const backToTop = document.getElementById('back-to-top');
+  if (backToTop) {
+    backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  }
   function updateScrollProgress() {
     const scrollable = document.documentElement.scrollHeight - window.innerHeight;
     const percent = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
     document.getElementById('progress').style.width = percent + '%';
+    if (backToTop) backToTop.classList.toggle('visible', window.scrollY > 420);
   }
   window.addEventListener('scroll', updateScrollProgress, { passive: true });
   updateScrollProgress();
+
+  } else {
+    sections.forEach((section) => section.classList.add('visible'));
+  }
+
+  // Copy email addresses with a secure-clipboard path and a browser fallback.
+  document.querySelectorAll('[data-copy]').forEach((button) => {
+    button.addEventListener('click', async () => {
+      const value = button.dataset.copy;
+      try {
+        if (!navigator.clipboard || !window.isSecureContext) throw new Error('Clipboard API unavailable');
+        await navigator.clipboard.writeText(value);
+        notify(lang === 'fa' ? 'نشانی ایمیل کپی شد' : 'Email address copied');
+      } catch (_) {
+        const field = document.createElement('textarea');
+        field.value = value;
+        field.setAttribute('readonly', '');
+        field.style.position = 'fixed';
+        field.style.opacity = '0';
+        document.body.appendChild(field);
+        field.select();
+        const copied = document.execCommand('copy');
+        field.remove();
+        notify(copied
+          ? (lang === 'fa' ? 'نشانی ایمیل کپی شد' : 'Email address copied')
+          : (lang === 'fa' ? 'کپی خودکار ممکن نبود؛ ایمیل را انتخاب کنید' : 'Copy unavailable; please select the address'));
+      }
+    });
+  });
 
   // Harmless Easter egg: type POURIA anywhere outside an editable field.
   let typed = '';
