@@ -46,9 +46,11 @@ The skill list reflects the areas stated in the résumé. No proficiency percent
 - Persian RTL and English LTR modes.
 - Dark / light theme toggle with saved preferences.
 - Responsive navigation and mobile menu.
-- Personal portrait in `assets/images/pouria-nouri.jpg`.
+- Personal portrait: a sharper WebP version is assembled from four small Base64 asset files at page load; the original JPEG remains the fallback. The portrait can be clicked to open the larger image.
 - Education, academic foundations, technical skills, projects, career objective, languages, and contact sections.
 - Clickable Instagram, GitHub, LinkedIn, Telegram, YouTube, email, and telephone links.
+- Copy-to-clipboard controls for both email addresses, with a browser fallback.
+- Floating back-to-top button and scroll-triggered section reveal effects.
 - Active navigation highlighting and scroll progress bar.
 - Harmless keyboard Easter egg: type `POURIA` outside an editable field.
 - SEO description, Open Graph metadata, favicon, focus-visible states, and reduced-motion support.
@@ -84,7 +86,7 @@ Then open `http://localhost:8000`.
 ## Customize
 
 - Update contact details and social destinations in `index.html`.
-- Replace `assets/images/pouria-nouri.jpg` to change the portrait; keep the same filename or update the path in the HTML.
+- Replace `assets/images/pouria-nouri.jpg` to change the portrait fallback. To change the sharper WebP portrait, regenerate the four `profile-photo-*.b64` payload files from a WebP image and keep their order unchanged.
 - Edit the corresponding `data-fa` and `data-en` attributes to change Persian and English text together.
 - Add a project repository link only when a real public URL is available.
 - Update SEO title, description, canonical URL, and Open Graph metadata in `index.html` if the site address changes.
