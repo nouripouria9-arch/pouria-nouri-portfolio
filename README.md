@@ -1,26 +1,57 @@
 # Pouria Nouri — Personal Portfolio
 
-A Persian-first, bilingual (Persian / English), responsive personal portfolio built with **HTML5, CSS3, and vanilla JavaScript**. It is designed for static hosting and GitHub Pages; no backend, build step, framework, or API key is required.
+A Persian-first, bilingual (Persian / English), responsive portfolio built with **HTML5, CSS3, and vanilla JavaScript**. It is designed for static hosting on GitHub Pages and requires no backend or build step.
 
 ## Live website
 
-After GitHub Pages is enabled for this repository, the site address is:
-
-**https://nouripouria9-arch.github.io/pouria-nouri-portfolio/**
+https://nouripouria9-arch.github.io/pouria-nouri-portfolio/
 
 Repository: https://github.com/nouripouria9-arch/pouria-nouri-portfolio
 
+## Profile summary
+
+The content on this website is based on the Persian and English résumé files provided by Pouria Nouri.
+
+- **Academic status:** B.Sc. in Computer Engineering, Islamic Azad University, Shahr-e Qods Branch — currently enrolled.
+- **Professional focus:** AI, Python development, computer vision, data analysis, and deep learning.
+- **Languages:** Persian (Native), English (Intermediate).
+- **Career objective:** Internship, entry-level, or project-based opportunities in Python development, computer vision, data analysis, and artificial intelligence.
+
+Personal details that are not useful for a public professional portfolio (such as age and marital status) are intentionally not displayed.
+
+## Featured and personal projects
+
+- **RetailVision Pro** — computer-vision project in development for retail shelf-image analysis. Target capabilities include product detection and shelf-level visual insights. The workflow evaluates public image datasets such as SKU110K and is designed around reproducible Jupyter Notebook work and CPU-friendly execution.
+- **Weather App** — Python / Tkinter desktop weather app using Open-Meteo geocoding and weather APIs, with a Persian interface.
+- **Generate QR Code App** — Python / PySide6 QR generator with preview, PNG/JPEG export, clipboard support, browser launching, and recent URL history.
+- **Gemini AI Chat** — Python desktop chat application with Gemini, light/dark themes, Markdown-style responses, session history, and background API handling.
+- **Sanjesh App** — beta desktop application for university entrance-exam candidate and score management, statistical analysis, visualization, reporting, CSV/Excel/JSON exchange, and SQLite storage.
+- **YouTube / Instagram Downloader** — Python / PySide6 application using yt-dlp for accessible video URLs, with metadata and thumbnail retrieval, quality selection, progress, and cancellation.
+
+Project repository links are not invented. Add a link to a project card only after its public repository URL is available.
+
+## Skills and academic foundations
+
+- **Programming:** Python, C++, C#, Java.
+- **Web:** HTML, CSS, JavaScript.
+- **Data and machine learning:** Data analysis, machine learning, deep learning.
+- **Computer vision:** Computer vision and digital image processing.
+- **AI study areas:** Deep learning, natural language processing (NLP), and large language models (LLMs).
+- **Academic foundations:** Introduction to programming, Python programming, data analysis, machine learning, computer vision, digital image processing, and deep learning.
+
+The skill list reflects the areas stated in the résumé. No proficiency percentages or unsupported expertise claims are used.
+
 ## Features
 
-- Persian-first interface with RTL layout and an English LTR mode.
-- Language switcher (FA / EN) and dark / light theme toggle; preferences are saved in browser storage when available.
-- Responsive navigation for mobile, tablet, and desktop.
-- Personal portrait included at `assets/images/pouria-nouri.jpg`.
-- Sections for introduction, background, technical skills, projects, and contact details.
-- Clickable social links, email links, and telephone link.
-- Copy-to-clipboard controls for both email addresses, with a fallback for browsers without the Clipboard API.
-- Scroll progress, active navigation state, section reveal effects, back-to-top control, and a harmless keyboard Easter egg (`P O U R I A`).
-- SEO metadata, Open Graph metadata, favicon, keyboard focus states, and reduced-motion support.
+- Persian RTL and English LTR modes.
+- Dark / light theme toggle with saved preferences.
+- Responsive navigation and mobile menu.
+- Personal portrait in `assets/images/pouria-nouri.jpg`.
+- Education, academic foundations, technical skills, projects, career objective, languages, and contact sections.
+- Clickable Instagram, GitHub, LinkedIn, Telegram, YouTube, email, and telephone links.
+- Active navigation highlighting and scroll progress bar.
+- Harmless keyboard Easter egg: type `POURIA` outside an editable field.
+- SEO description, Open Graph metadata, favicon, focus-visible states, and reduced-motion support.
 
 ## Project structure
 
@@ -42,35 +73,32 @@ portfolio/
 
 ## Run locally
 
-No installation is required. Open `index.html` in a modern browser. For a local web-server preview, run from the project folder:
+Open `index.html` in a modern browser. Or start a local static server from the project root:
 
 ```bash
 python -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
+Then open `http://localhost:8000`.
 
-## Personalize the website
+## Customize
 
-1. **GitHub profile:** `js/script.js` contains `SITE_CONFIG.githubProfileUrl`, currently set to `https://github.com/nouripouria9-arch`.
-2. **Profile photo:** replace `assets/images/pouria-nouri.jpg` with another image using the same filename, or update the image path and alt text in `index.html`.
-3. **Project list:** edit the `projects` array and translation entries near the top of `js/script.js`. Set a real `repositoryUrl` when a project repository is published.
-4. **Skills:** edit the skill tags in `index.html`. No unverified proficiency percentages are shown.
-5. **Contact details:** update the relevant links and text in `index.html` if your contact information changes.
-6. **SEO preview:** update the title, description, canonical URL, and Open Graph fields in `index.html` if the site address changes.
+- Update contact details and social destinations in `index.html`.
+- Replace `assets/images/pouria-nouri.jpg` to change the portrait; keep the same filename or update the path in the HTML.
+- Edit the corresponding `data-fa` and `data-en` attributes to change Persian and English text together.
+- Add a project repository link only when a real public URL is available.
+- Update SEO title, description, canonical URL, and Open Graph metadata in `index.html` if the site address changes.
 
-The RetailVisionPro entry is identified as **In Development**. Its illustration is a conceptual visual, not a screenshot of a finished application.
+## GitHub Pages deployment
 
-## Enable GitHub Pages for this repository
+The website files are stored in the repository root on the `main` branch.
 
-The source files are committed to the repository's `main` branch and the website is designed to publish from the repository root. To turn on the GitHub Pages hosting setting:
-
-1. Open the repository: https://github.com/nouripouria9-arch/pouria-nouri-portfolio
-2. Select **Settings** → **Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select branch **main** and folder **/(root)**.
-5. Click **Save**.
-6. Wait for the Pages deployment to complete. GitHub will show the live URL in the Pages section.
+1. Open **Settings → Pages** in this repository.
+2. Under **Build and deployment**, choose **Deploy from a branch**.
+3. Select `main` and `/(root)`.
+4. Save the settings.
+5. Check the **Actions** tab for the Pages build and deployment workflow.
+6. When the deployment succeeds, open the live website URL shown in the Pages settings.
 
 Expected project-site URL:
 
@@ -78,24 +106,21 @@ Expected project-site URL:
 https://nouripouria9-arch.github.io/pouria-nouri-portfolio/
 ```
 
-## Pre-publish and responsive testing checklist
+## Final testing checklist
 
-- [ ] Open the live URL and confirm the portrait loads.
-- [ ] Test every navigation item on desktop and mobile widths.
-- [ ] Switch Persian → English → Persian; confirm layout direction changes RTL/LTR correctly.
-- [ ] Switch dark → light → dark; confirm text and cards remain readable.
-- [ ] Click all social cards and confirm they open the intended destinations.
-- [ ] Click each email address and confirm its `mailto:` destination.
-- [ ] Test both copy-email controls on HTTPS or localhost.
-- [ ] Click the phone card on a device with a phone handler.
-- [ ] Test back-to-top, scroll progress, and active navigation highlight.
-- [ ] Type `POURIA` (without a focused input) and confirm the harmless animation appears.
-- [ ] Check the layout around 360px, 390px, 768px, 1024px, and desktop width.
-- [ ] Check keyboard navigation and visible focus outlines.
-- [ ] Enable reduced motion in the operating system and confirm animations are minimized.
-- [ ] Open the live site in a private/incognito window and confirm CSS, JavaScript, and image paths load.
+- [ ] Confirm the home page and portrait load on the published URL.
+- [ ] Switch Persian → English → Persian and verify RTL/LTR direction.
+- [ ] Switch dark → light → dark and check text contrast.
+- [ ] Test all navigation links on desktop and mobile.
+- [ ] Test every social, mailto, and tel destination.
+- [ ] Confirm the project descriptions and project status labels.
+- [ ] Check responsive layouts at 360px, 390px, 768px, 1024px, and desktop widths.
+- [ ] Navigate the website using only a keyboard and confirm visible focus indicators.
+- [ ] Enable reduced motion in the operating system and verify that animation is minimized.
+- [ ] Test in a private/incognito browser window.
 
-## Notes
+## Privacy and security
 
-- This is a static website. It has no server-side forms, analytics, tracking scripts, external JavaScript libraries, or API credentials.
-- Contact details are shown because they were supplied for this public portfolio. Review them before keeping the repository public.
+- This is a static website. It has no server-side forms, analytics, tracking scripts, or API keys.
+- The Gemini project is described without exposing any API credential.
+- The public portfolio includes only contact details intentionally provided for professional contact. Review them periodically.
