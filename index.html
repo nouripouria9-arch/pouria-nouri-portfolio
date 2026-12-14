@@ -3,45 +3,187 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#07111f">
-<meta name="description" content="وب‌سایت شخصی پوریا نوری؛ دانشجوی مهندسی هوش مصنوعی، علاقه‌مند به بینایی ماشین و یادگیری ماشین.">
+<meta name="description" content="پوریا نوری، دانشجوی کارشناسی مهندسی کامپیوتر در دانشگاه آزاد اسلامی واحد شهر قدس؛ علاقه‌مند به هوش مصنوعی، توسعه پایتون، بینایی ماشین و تحلیل داده.">
 <meta name="author" content="Pouria Nouri">
-<meta property="og:type" content="website"><meta property="og:title" content="پوریا نوری | مهندسی هوش مصنوعی">
-<meta property="og:description" content="معرفی، مهارت‌ها، پروژه‌ها و راه‌های ارتباط با پوریا نوری.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="پوریا نوری | مهندسی کامپیوتر، هوش مصنوعی و توسعه نرم‌افزار">
+<meta property="og:description" content="معرفی حرفه‌ای، تحصیلات، مهارت‌ها و پروژه‌های نرم‌افزاری و هوش مصنوعی پوریا نوری.">
 <meta property="og:url" content="https://nouripouria9-arch.github.io/pouria-nouri-portfolio/">
 <meta property="og:image" content="https://nouripouria9-arch.github.io/pouria-nouri-portfolio/assets/images/pouria-nouri.jpg">
 <link rel="canonical" href="https://nouripouria9-arch.github.io/pouria-nouri-portfolio/">
 <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css"><title>پوریا نوری | دانشجوی مهندسی هوش مصنوعی</title>
+<link rel="stylesheet" href="css/style.css">
+<title>پوریا نوری | دانشجوی مهندسی کامپیوتر</title>
 </head>
 <body>
 <div class="progress" id="progress"></div>
-<header class="header"><a class="brand" href="#home"><b>PN<span>.</span></b> Pouria Nouri</a>
-<button class="menu" id="menu" aria-label="باز کردن منو">☰</button>
-<nav id="nav"><a href="#home" data-fa="خانه" data-en="Home">خانه</a><a href="#about" data-fa="درباره من" data-en="About">درباره من</a><a href="#skills" data-fa="مهارت‌ها" data-en="Skills">مهارت‌ها</a><a href="#projects" data-fa="پروژه‌ها" data-en="Projects">پروژه‌ها</a><a href="#contact" data-fa="ارتباط" data-en="Contact">ارتباط</a></nav>
-<div class="actions"><button id="lang" aria-label="تغییر زبان">EN</button><button id="theme" aria-label="تغییر پوسته">☼</button></div></header>
+<header class="header">
+  <a class="brand" href="#home" aria-label="Pouria Nouri"><b>PN<span>.</span></b> Pouria Nouri</a>
+  <button class="menu" id="menu" aria-label="باز کردن منو" aria-expanded="false">☰</button>
+  <nav id="nav" aria-label="ناوبری اصلی">
+    <a href="#home" data-fa="خانه" data-en="Home">خانه</a>
+    <a href="#about" data-fa="درباره من" data-en="About">درباره من</a>
+    <a href="#education" data-fa="تحصیلات" data-en="Education">تحصیلات</a>
+    <a href="#skills" data-fa="مهارت‌ها" data-en="Skills">مهارت‌ها</a>
+    <a href="#projects" data-fa="پروژه‌ها" data-en="Projects">پروژه‌ها</a>
+    <a href="#contact" data-fa="ارتباط" data-en="Contact">ارتباط</a>
+  </nav>
+  <div class="actions">
+    <button id="lang" aria-label="تغییر زبان">EN</button>
+    <button id="theme" aria-label="تغییر پوسته">☼</button>
+  </div>
+</header>
+
 <main>
-<section class="hero wrap" id="home"><div class="hero-copy"><p class="eyebrow" data-fa="سلام، به فضای دیجیتال من خوش آمدید" data-en="WELCOME TO MY DIGITAL SPACE">سلام، به فضای دیجیتال من خوش آمدید</p>
-<p data-fa="من هستم" data-en="I AM">من هستم</p><h1>Pouria <em>Nouri</em></h1>
-<h2 data-fa="دانشجوی مهندسی هوش مصنوعی | علاقه‌مند به بینایی ماشین" data-en="AI Engineering Student | Computer Vision Enthusiast">دانشجوی مهندسی هوش مصنوعی | علاقه‌مند به بینایی ماشین</h2>
-<p class="intro" data-fa="به هوش مصنوعی، بینایی ماشین، یادگیری ماشین و ساخت راهکارهای فناورانه و کاربردی علاقه‌مندم. اینجا می‌توانید با مسیر یادگیری، مهارت‌ها و پروژه‌های من آشنا شوید." data-en="I'm passionate about artificial intelligence, computer vision, machine learning, and building useful technology solutions. Explore my learning journey, skills, and projects.">به هوش مصنوعی، بینایی ماشین، یادگیری ماشین و ساخت راهکارهای فناورانه و کاربردی علاقه‌مندم. اینجا می‌توانید با مسیر یادگیری، مهارت‌ها و پروژه‌های من آشنا شوید.</p>
-<div class="buttons"><a class="btn primary" href="#projects" data-fa="مشاهده پروژه‌ها ↗" data-en="Explore My Work ↗">مشاهده پروژه‌ها ↗</a><a class="btn ghost" href="#contact" data-fa="ارتباط با من" data-en="Contact Me">ارتباط با من</a></div>
-<div class="social-mini"><a href="https://www.linkedin.com/in/pouria-nouri-b16833203/" target="_blank" rel="noopener noreferrer">in</a><a href="https://github.com/nouripouria9-arch" target="_blank" rel="noopener noreferrer">⌘</a><a href="https://t.me/nri_Pra" target="_blank" rel="noopener noreferrer">➤</a></div></div>
-<div class="portrait"><div class="orbit"></div><img src="assets/images/pouria-nouri.jpg" alt="پرتره پوریا نوری با کت‌وشلوار مشکی"><div class="photo-tag">AI ENGINEERING · PYTHON</div></div></section>
-<section class="section wrap" id="about"><p class="kicker" data-fa="شناخت بیشتر" data-en="GET TO KNOW ME">شناخت بیشتر</p><h2 data-fa="درباره <em>من</em>" data-en="About <em>Me</em>">درباره <em>من</em></h2><div class="glass about"><p data-fa="من پوریا نوری هستم؛ دانشجوی مهندسی هوش مصنوعی و علاقه‌مند به شناخت عمیق‌تر فناوری‌هایی که می‌توانند مسائل واقعی را حل کنند. برای من یادگیری زمانی ارزشمندتر می‌شود که بتوانم آن را در قالب یک محصول یا راهکار قابل استفاده به کار بگیرم." data-en="I'm Pouria Nouri, an Artificial Intelligence Engineering student interested in technologies that solve real-world problems. Learning becomes more meaningful to me when I can turn it into a useful product or solution.">من پوریا نوری هستم؛ دانشجوی مهندسی هوش مصنوعی و علاقه‌مند به شناخت عمیق‌تر فناوری‌هایی که می‌توانند مسائل واقعی را حل کنند. برای من یادگیری زمانی ارزشمندتر می‌شود که بتوانم آن را در قالب یک محصول یا راهکار قابل استفاده به کار بگیرم.</p><p data-fa="تمرکز و علاقه‌ام بر هوش مصنوعی، بینایی ماشین، یادگیری ماشین و یادگیری عمیق است. در کنار این حوزه‌ها، به توسعه نرم‌افزار و ساخت پروژه‌های کاربردی نیز توجه دارم." data-en="My interests include AI, computer vision, machine learning, and deep learning, alongside software development and practical project building.">تمرکز و علاقه‌ام بر هوش مصنوعی، بینایی ماشین، یادگیری ماشین و یادگیری عمیق است. در کنار این حوزه‌ها، به توسعه نرم‌افزار و ساخت پروژه‌های کاربردی نیز توجه دارم.</p></div></section>
-<section class="section wrap" id="skills"><p class="kicker" data-fa="جعبه ابزار من" data-en="MY TOOLKIT">جعبه ابزار من</p><h2 data-fa="مهارت‌های <em>فنی</em>" data-en="Technical <em>Skills</em>">مهارت‌های <em>فنی</em></h2><div class="skill-grid">
-<article class="glass"><h3>Artificial Intelligence</h3><p>Machine Learning · Deep Learning · Computer Vision · YOLO</p></article><article class="glass"><h3>Programming</h3><p>Python · JavaScript · HTML5 · CSS3</p></article><article class="glass"><h3>Tools & Technologies</h3><p>Git · GitHub · OpenCV · NumPy · PyTorch · TensorFlow</p></article></div></section>
-<section class="section wrap" id="projects"><p class="kicker" data-fa="کارهای منتخب" data-en="SELECTED WORK">کارهای منتخب</p><h2 data-fa="پروژه‌های <em>من</em>" data-en="My <em>Projects</em>">پروژه‌های <em>من</em></h2><article class="glass project"><div class="project-art"><span>RV</span><small>COMPUTER VISION / AI</small></div><div><span class="status" data-fa="در حال توسعه" data-en="IN DEVELOPMENT">در حال توسعه</span><h3>RetailVisionPro</h3><p data-fa="سامانه دسکتاپ در حال توسعه برای تحلیل هوشمند تصاویر قفسه فروشگاه، بررسی موجودی و شناسایی محصولات با کمک بینایی ماشین." data-en="A desktop application in development for intelligent retail shelf image analysis, inventory review, and product detection using computer vision.">سامانه دسکتاپ در حال توسعه برای تحلیل هوشمند تصاویر قفسه فروشگاه، بررسی موجودی و شناسایی محصولات با کمک بینایی ماشین.</p><div class="tags">Python · PySide6 · YOLO · OpenCV</div></div></article></section>
-<section class="section wrap" id="contact"><p class="kicker" data-fa="در تماس باشیم" data-en="LET'S CONNECT">در تماس باشیم</p><h2 data-fa="راه‌های <em>ارتباط</em>" data-en="Get in <em>Touch</em>">راه‌های <em>ارتباط</em></h2><div class="contact-grid">
-<a class="glass contact" href="mailto:nouripouria9@gmail.com"><b>✉</b><span>ایمیل اصلی / Primary Email</span><strong>nouripouria9@gmail.com</strong></a>
-<a class="glass contact" href="mailto:nouripouria3@gmail.com"><b>✉</b><span>ایمیل جایگزین / Alternative Email</span><strong>nouripouria3@gmail.com</strong><small>در صورت عدم دریافت پاسخ از ایمیل اصلی</small></a>
-<a class="glass contact" href="tel:+989203620459"><b>☎</b><span>تلفن / Phone</span><strong>+989203620459</strong></a>
-<a class="glass contact" href="https://www.instagram.com/pouria_nouri_9/" target="_blank" rel="noopener noreferrer"><b>◎</b><span>Instagram</span><strong>@pouria_nouri_9</strong></a>
-<a class="glass contact" href="https://github.com/nouripouria9-arch" target="_blank" rel="noopener noreferrer"><b>⌘</b><span>GitHub</span><strong>nouripouria9-arch</strong></a>
-<a class="glass contact" href="https://www.linkedin.com/in/pouria-nouri-b16833203/" target="_blank" rel="noopener noreferrer"><b>in</b><span>LinkedIn</span><strong>Pouria Nouri</strong></a>
-<a class="glass contact" href="https://t.me/nri_Pra" target="_blank" rel="noopener noreferrer"><b>➤</b><span>Telegram</span><strong>@nri_Pra</strong></a>
-<a class="glass contact" href="https://www.youtube.com/@pnouri-9" target="_blank" rel="noopener noreferrer"><b>▶</b><span>YouTube</span><strong>@pnouri-9</strong></a>
-<a class="glass contact" href="https://t.me/pouria_nouri_9" target="_blank" rel="noopener noreferrer"><b>◉</b><span>Telegram Channel</span><strong>@pouria_nouri_9</strong></a>
-</div></section></main>
-<footer><span>© <span id="year"></span> Pouria Nouri</span><span data-fa="ساخته‌شده با علاقه به فناوری و یادگیری" data-en="Built with curiosity for technology and learning">ساخته‌شده با علاقه به فناوری و یادگیری</span><a href="#home">↑</a></footer>
+<section class="hero wrap" id="home">
+  <div class="hero-copy">
+    <p class="eyebrow" data-fa="هوش مصنوعی · نرم‌افزار · بینایی ماشین" data-en="ARTIFICIAL INTELLIGENCE · SOFTWARE · COMPUTER VISION">هوش مصنوعی · نرم‌افزار · بینایی ماشین</p>
+    <p data-fa="سلام، من هستم" data-en="HELLO, I'M">سلام، من هستم</p>
+    <h1>Pouria <em>Nouri</em></h1>
+    <h2 data-fa="دانشجوی مهندسی کامپیوتر | هوش مصنوعی و توسعه نرم‌افزار" data-en="Computer Engineering Student | AI & Software Development">دانشجوی مهندسی کامپیوتر | هوش مصنوعی و توسعه نرم‌افزار</h2>
+    <p class="intro" data-fa="دانشجوی کارشناسی مهندسی کامپیوتر در دانشگاه آزاد اسلامی، واحد شهر قدس؛ با علاقه به توسعه نرم‌افزار و هوش مصنوعی. زمینه‌های مورد علاقه و مطالعات من شامل برنامه‌نویسی Python، تحلیل داده، یادگیری ماشین، بینایی ماشین و پردازش تصویر دیجیتال است. هدفم به‌کارگیری این دانش در پروژه‌های عملی و راهکارهای نرم‌افزاری کاربردی است." data-en="I am an undergraduate Computer Engineering student at Islamic Azad University, Shahr-e Qods Branch, interested in software development and artificial intelligence. My technical interests and studies include Python programming, data analysis, machine learning, computer vision, and digital image processing. I aim to apply this knowledge to practical projects and useful software solutions.">دانشجوی کارشناسی مهندسی کامپیوتر در دانشگاه آزاد اسلامی، واحد شهر قدس؛ با علاقه به توسعه نرم‌افزار و هوش مصنوعی. زمینه‌های مورد علاقه و مطالعات من شامل برنامه‌نویسی Python، تحلیل داده، یادگیری ماشین، بینایی ماشین و پردازش تصویر دیجیتال است. هدفم به‌کارگیری این دانش در پروژه‌های عملی و راهکارهای نرم‌افزاری کاربردی است.</p>
+    <div class="buttons">
+      <a class="btn primary" href="#projects" data-fa="مشاهده پروژه‌ها ↗" data-en="Explore My Projects ↗">مشاهده پروژه‌ها ↗</a>
+      <a class="btn ghost" href="#contact" data-fa="ارتباط با من" data-en="Contact Me">ارتباط با من</a>
+    </div>
+    <div class="social-mini" aria-label="پروفایل‌های حرفه‌ای">
+      <a href="https://www.linkedin.com/in/pouria-nouri-b16833203/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+      <a href="https://github.com/nouripouria9-arch" target="_blank" rel="noopener noreferrer" aria-label="GitHub">⌘</a>
+      <a href="https://t.me/nri_Pra" target="_blank" rel="noopener noreferrer" aria-label="Telegram">➤</a>
+    </div>
+    <div class="hero-facts">
+      <span data-fa="فارسی: زبان مادری" data-en="Persian: Native">فارسی: زبان مادری</span>
+      <span data-fa="انگلیسی: متوسط" data-en="English: Intermediate">انگلیسی: متوسط</span>
+    </div>
+  </div>
+  <div class="portrait">
+    <div class="orbit"></div>
+    <img src="assets/images/pouria-nouri.jpg" alt="عکس پرسنلی پوریا نوری با کت‌وشلوار مشکی" width="360" height="539">
+    <div class="photo-tag">AI · SOFTWARE · COMPUTER VISION</div>
+  </div>
+</section>
+
+<section class="section wrap" id="about">
+  <p class="kicker" data-fa="شناخت بیشتر" data-en="GET TO KNOW ME">شناخت بیشتر</p>
+  <h2 data-fa="خلاصه <em>حرفه‌ای</em>" data-en="Professional <em>Profile</em>">خلاصه <em>حرفه‌ای</em></h2>
+  <div class="glass about">
+    <p data-fa="من پوریا نوری هستم؛ دانشجوی کارشناسی مهندسی کامپیوتر در دانشگاه آزاد اسلامی، واحد شهر قدس. به توسعه نرم‌افزار و هوش مصنوعی علاقه دارم و پیشینه فنی و مطالعاتی‌ام شامل برنامه‌نویسی Python، تحلیل داده، یادگیری ماشین، بینایی ماشین و پردازش تصویر دیجیتال است." data-en="I am Pouria Nouri, an undergraduate Computer Engineering student at Islamic Azad University, Shahr-e Qods Branch. I am interested in software development and artificial intelligence. My technical background and studies include Python programming, data analysis, machine learning, computer vision, and digital image processing.">من پوریا نوری هستم؛ دانشجوی کارشناسی مهندسی کامپیوتر در دانشگاه آزاد اسلامی، واحد شهر قدس. به توسعه نرم‌افزار و هوش مصنوعی علاقه دارم و پیشینه فنی و مطالعاتی‌ام شامل برنامه‌نویسی Python، تحلیل داده، یادگیری ماشین، بینایی ماشین و پردازش تصویر دیجیتال است.</p>
+    <p data-fa="همچنین در زمینه یادگیری عمیق، پردازش زبان طبیعی (NLP) و مدل‌های زبانی بزرگ (LLMs) مطالعه کرده‌ام و تلاش می‌کنم این آموخته‌ها را در پروژه‌های عملی نرم‌افزار و هوش مصنوعی به کار بگیرم." data-en="I have also studied deep learning, natural language processing (NLP), and large language models (LLMs). I am working toward applying this knowledge in practical software and AI projects.">همچنین در زمینه یادگیری عمیق، پردازش زبان طبیعی (NLP) و مدل‌های زبانی بزرگ (LLMs) مطالعه کرده‌ام و تلاش می‌کنم این آموخته‌ها را در پروژه‌های عملی نرم‌افزار و هوش مصنوعی به کار بگیرم.</p>
+  </div>
+  <div class="focus-strip">
+    <span>Artificial Intelligence</span><span>Python Development</span><span>Computer Vision</span><span>Data Analysis</span><span>Deep Learning</span>
+  </div>
+</section>
+
+<section class="section wrap" id="education">
+  <p class="kicker" data-fa="مسیر دانشگاهی" data-en="ACADEMIC BACKGROUND">مسیر دانشگاهی</p>
+  <h2 data-fa="تحصیلات و <em>مبانی علمی</em>" data-en="Education & <em>Foundations</em>">تحصیلات و <em>مبانی علمی</em></h2>
+  <article class="glass education-card">
+    <div class="edu-mark">B.Sc.</div>
+    <div>
+      <span class="status" data-fa="در حال تحصیل" data-en="CURRENTLY ENROLLED">در حال تحصیل</span>
+      <h3 data-fa="کارشناسی مهندسی کامپیوتر" data-en="B.Sc. in Computer Engineering">کارشناسی مهندسی کامپیوتر</h3>
+      <p data-fa="دانشگاه آزاد اسلامی، واحد شهر قدس" data-en="Islamic Azad University, Shahr-e Qods Branch">دانشگاه آزاد اسلامی، واحد شهر قدس</p>
+    </div>
+  </article>
+  <h3 class="subheading" data-fa="مبانی و زمینه‌های علمی" data-en="Academic Foundations">مبانی و زمینه‌های علمی</h3>
+  <div class="chip-list">
+    <span data-fa="مبانی برنامه‌نویسی" data-en="Introduction to Programming">مبانی برنامه‌نویسی</span>
+    <span>Python Programming</span>
+    <span data-fa="تحلیل داده" data-en="Data Analysis">تحلیل داده</span>
+    <span data-fa="یادگیری ماشین" data-en="Machine Learning">یادگیری ماشین</span>
+    <span data-fa="بینایی ماشین" data-en="Computer Vision">بینایی ماشین</span>
+    <span data-fa="پردازش تصویر دیجیتال" data-en="Digital Image Processing">پردازش تصویر دیجیتال</span>
+    <span data-fa="یادگیری عمیق" data-en="Deep Learning">یادگیری عمیق</span>
+  </div>
+</section>
+
+<section class="section wrap" id="skills">
+  <p class="kicker" data-fa="توانمندی‌ها و ابزارها" data-en="CAPABILITIES & TOOLS">توانمندی‌ها و ابزارها</p>
+  <h2 data-fa="مهارت‌های <em>فنی</em>" data-en="Technical <em>Skills</em>">مهارت‌های <em>فنی</em></h2>
+  <div class="skill-grid">
+    <article class="glass skill-card"><div class="skill-icon">⌨</div><h3 data-fa="زبان‌های برنامه‌نویسی" data-en="Programming Languages">زبان‌های برنامه‌نویسی</h3><p>Python · C++ · C# · Java</p></article>
+    <article class="glass skill-card"><div class="skill-icon">⌘</div><h3 data-fa="فناوری‌های وب" data-en="Web Technologies">فناوری‌های وب</h3><p>HTML · CSS · JavaScript</p></article>
+    <article class="glass skill-card"><div class="skill-icon">▦</div><h3 data-fa="داده و یادگیری ماشین" data-en="Data & Machine Learning">داده و یادگیری ماشین</h3><p data-fa="تحلیل داده · یادگیری ماشین · یادگیری عمیق" data-en="Data Analysis · Machine Learning · Deep Learning">تحلیل داده · یادگیری ماشین · یادگیری عمیق</p></article>
+    <article class="glass skill-card"><div class="skill-icon">◉</div><h3 data-fa="بینایی ماشین" data-en="Computer Vision">بینایی ماشین</h3><p data-fa="بینایی ماشین · پردازش تصویر دیجیتال" data-en="Computer Vision · Digital Image Processing">بینایی ماشین · پردازش تصویر دیجیتال</p></article>
+    <article class="glass skill-card"><div class="skill-icon">✳</div><h3 data-fa="حوزه‌های هوش مصنوعی" data-en="AI Knowledge Areas">حوزه‌های هوش مصنوعی</h3><p>Deep Learning · NLP · LLMs</p></article>
+  </div>
+  <p class="note" data-fa="این فهرست حوزه‌های فنی و مطالعاتی درج‌شده در رزومه را نشان می‌دهد و به معنی سطح مهارت یا تخصص تأییدشده نیست." data-en="This list reflects the technical and study areas stated in my résumé; it does not imply a verified proficiency level or expert certification.">این فهرست حوزه‌های فنی و مطالعاتی درج‌شده در رزومه را نشان می‌دهد و به معنی سطح مهارت یا تخصص تأییدشده نیست.</p>
+</section>
+
+<section class="section wrap" id="projects">
+  <p class="kicker" data-fa="توسعه و تجربه عملی" data-en="BUILDING & PRACTICAL WORK">توسعه و تجربه عملی</p>
+  <h2 data-fa="پروژه‌های <em>منتخب</em>" data-en="Selected <em>Projects</em>">پروژه‌های <em>منتخب</em></h2>
+  <p class="section-intro" data-fa="مجموعه‌ای از پروژه‌های دسکتاپ، داده و هوش مصنوعی که در رزومه‌ام معرفی کرده‌ام." data-en="A collection of desktop, data, and AI projects documented in my résumé.">مجموعه‌ای از پروژه‌های دسکتاپ، داده و هوش مصنوعی که در رزومه‌ام معرفی کرده‌ام.</p>
+  <div class="project-grid">
+    <article class="glass project-card featured">
+      <div class="project-top"><span class="project-number">01</span><span class="status" data-fa="در حال توسعه" data-en="IN DEVELOPMENT">در حال توسعه</span></div>
+      <h3>RetailVision Pro</h3><p class="project-type">COMPUTER VISION · RETAIL IMAGE ANALYSIS</p>
+      <p data-fa="پروژه بینایی ماشین با تمرکز بر تحلیل تصاویر قفسه فروشگاه؛ قابلیت‌های هدف شامل شناسایی محصولات و استخراج بینش‌های بصری در سطح قفسه است." data-en="A computer vision project focused on retail shelf-image analysis. Target capabilities include product detection and shelf-level visual insights.">پروژه بینایی ماشین با تمرکز بر تحلیل تصاویر قفسه فروشگاه؛ قابلیت‌های هدف شامل شناسایی محصولات و استخراج بینش‌های بصری در سطح قفسه است.</p>
+      <p data-fa="در حال ارزیابی مجموعه‌داده‌های عمومی مانند SKU110K و توسعه گردش‌کار بازتولیدپذیر در Jupyter Notebook، با اولویت اجرای سازگار با CPU و مصرف بهینه منابع." data-en="Evaluating public image datasets such as SKU110K and developing a reproducible Jupyter Notebook workflow, with CPU-friendly, resource-conscious execution as an engineering constraint.">در حال ارزیابی مجموعه‌داده‌های عمومی مانند SKU110K و توسعه گردش‌کار بازتولیدپذیر در Jupyter Notebook، با اولویت اجرای سازگار با CPU و مصرف بهینه منابع.</p>
+      <div class="tags">Python · Computer Vision · Jupyter Notebook · SKU110K</div>
+    </article>
+    <article class="glass project-card">
+      <div class="project-top"><span class="project-number">02</span><span class="project-kind">PYTHON · TKINTER</span></div>
+      <h3>Weather App</h3><p data-fa="اپلیکیشن دسکتاپ هواشناسی که با استفاده از سرویس‌های مکان‌یابی و آب‌وهوای Open-Meteo، وضعیت فعلی شهر را دریافت و در رابط کاربری فارسی مبتنی بر Tkinter نمایش می‌دهد." data-en="A desktop weather application that retrieves current city conditions through Open-Meteo geocoding and weather APIs, presented in a Persian Tkinter interface.">اپلیکیشن دسکتاپ هواشناسی که با استفاده از سرویس‌های مکان‌یابی و آب‌وهوای Open-Meteo، وضعیت فعلی شهر را دریافت و در رابط کاربری فارسی مبتنی بر Tkinter نمایش می‌دهد.</p>
+      <div class="tags">Python · Tkinter · Open-Meteo API</div>
+    </article>
+    <article class="glass project-card">
+      <div class="project-top"><span class="project-number">03</span><span class="project-kind">PYTHON · PYSIDE6</span></div>
+      <h3>Generate QR Code App</h3><p data-fa="ابزار تولید کد QR با وضوح بالا از نشانی‌های وب اعتبارسنجی‌شده؛ دارای پیش‌نمایش، خروجی PNG/JPEG، پشتیبانی از کلیپ‌بورد، بازکردن در مرورگر و تاریخچه نشانی‌های اخیر." data-en="A high-resolution QR code generator for validated web URLs, with in-app preview, PNG/JPEG export, clipboard support, browser launching, and recent URL history.">ابزار تولید کد QR با وضوح بالا از نشانی‌های وب اعتبارسنجی‌شده؛ دارای پیش‌نمایش، خروجی PNG/JPEG، پشتیبانی از کلیپ‌بورد، بازکردن در مرورگر و تاریخچه نشانی‌های اخیر.</p>
+      <div class="tags">Python · PySide6 · QR · PNG/JPEG</div>
+    </article>
+    <article class="glass project-card">
+      <div class="project-top"><span class="project-number">04</span><span class="project-kind">GENERATIVE AI · PYTHON</span></div>
+      <h3>Gemini AI Chat</h3><p data-fa="اپلیکیشن دسکتاپ گفت‌وگو مبتنی بر Gemini با پوسته روشن و تاریک، پاسخ‌های قالب‌بندی‌شده به سبک Markdown، تاریخچه گفت‌وگو در نشست و مدیریت درخواست‌های API در پس‌زمینه." data-en="A Gemini-powered desktop chat application featuring light and dark themes, Markdown-style responses, session conversation history, and background API handling.">اپلیکیشن دسکتاپ گفت‌وگو مبتنی بر Gemini با پوسته روشن و تاریک، پاسخ‌های قالب‌بندی‌شده به سبک Markdown، تاریخچه گفت‌وگو در نشست و مدیریت درخواست‌های API در پس‌زمینه.</p>
+      <div class="tags">Python · Gemini API · Generative AI</div>
+    </article>
+    <article class="glass project-card">
+      <div class="project-top"><span class="project-number">05</span><span class="status" data-fa="نسخه بتا" data-en="BETA VERSION">نسخه بتا</span></div>
+      <h3>Sanjesh App</h3><p class="project-type">DATA MANAGEMENT · ANALYTICS</p>
+      <p data-fa="سامانه دسکتاپ برای مدیریت داوطلبان و نمرات آزمون ورودی دانشگاه، همراه با تحلیل آماری، مصورسازی داده، گزارش‌گیری، تبادل اطلاعات CSV/Excel/JSON و ذخیره‌سازی SQLite." data-en="A desktop beta system for managing university entrance-exam candidates and scores, with statistical analysis, data visualization, reporting, CSV/Excel/JSON exchange, and SQLite storage.">سامانه دسکتاپ برای مدیریت داوطلبان و نمرات آزمون ورودی دانشگاه، همراه با تحلیل آماری، مصورسازی داده، گزارش‌گیری، تبادل اطلاعات CSV/Excel/JSON و ذخیره‌سازی SQLite.</p>
+      <div class="tags">Data Analysis · SQLite · CSV · Excel · JSON</div>
+    </article>
+    <article class="glass project-card">
+      <div class="project-top"><span class="project-number">06</span><span class="project-kind">PYTHON · PYSIDE6</span></div>
+      <h3>YouTube / Instagram Downloader</h3><p data-fa="اپلیکیشن دسکتاپ برای دریافت ویدئو از نشانی‌های قابل دسترس YouTube و Instagram با yt-dlp؛ شامل دریافت فراداده و تصویر بندانگشتی، انتخاب کیفیت، نمایش پیشرفت و امکان لغو عملیات." data-en="A desktop application for downloading accessible YouTube and Instagram video URLs via yt-dlp, with metadata and thumbnail retrieval, quality selection, progress tracking, and cancellation.">اپلیکیشن دسکتاپ برای دریافت ویدئو از نشانی‌های قابل دسترس YouTube و Instagram با yt-dlp؛ شامل دریافت فراداده و تصویر بندانگشتی، انتخاب کیفیت، نمایش پیشرفت و امکان لغو عملیات.</p>
+      <div class="tags">Python · PySide6 · yt-dlp</div>
+    </article>
+  </div>
+  <p class="note" data-fa="برای پروژه‌هایی که نشانی مخزن عمومی آن‌ها در رزومه ارائه نشده، لینک GitHub جداگانه درج نشده است." data-en="Separate GitHub repository links are not shown for projects whose public repository URLs were not included in the résumé.">برای پروژه‌هایی که نشانی مخزن عمومی آن‌ها در رزومه ارائه نشده، لینک GitHub جداگانه درج نشده است.</p>
+</section>
+
+<section class="section wrap" id="career">
+  <p class="kicker" data-fa="گام بعدی" data-en="WHAT'S NEXT">گام بعدی</p>
+  <h2 data-fa="هدف <em>شغلی</em>" data-en="Career <em>Objective</em>">هدف <em>شغلی</em></h2>
+  <div class="glass career-card">
+    <p data-fa="به دنبال فرصت‌های کارآموزی، موقعیت‌های شغلی سطح ورودی یا همکاری پروژه‌محور در حوزه‌های توسعه Python، بینایی ماشین، تحلیل داده و هوش مصنوعی هستم. مشتاقم در پروژه‌های عملی مشارکت کنم، مهارت‌های مهندسی خود را تقویت کنم و از طریق همکاری در توسعه نرم‌افزار رشد کنم." data-en="I am seeking internship, entry-level, or project-based opportunities in Python development, computer vision, data analysis, and artificial intelligence. I am eager to contribute to practical projects, strengthen my engineering skills, and grow through collaborative software development.">به دنبال فرصت‌های کارآموزی، موقعیت‌های شغلی سطح ورودی یا همکاری پروژه‌محور در حوزه‌های توسعه Python، بینایی ماشین، تحلیل داده و هوش مصنوعی هستم. مشتاقم در پروژه‌های عملی مشارکت کنم، مهارت‌های مهندسی خود را تقویت کنم و از طریق همکاری در توسعه نرم‌افزار رشد کنم.</p>
+    <a class="btn primary" href="mailto:nouripouria9@gmail.com" data-fa="برای همکاری پیام بدهید ↗" data-en="Get in touch about opportunities ↗">برای همکاری پیام بدهید ↗</a>
+  </div>
+</section>
+
+<section class="section wrap" id="contact">
+  <p class="kicker" data-fa="در ارتباط باشیم" data-en="LET'S CONNECT">در ارتباط باشیم</p>
+  <h2 data-fa="راه‌های <em>ارتباط</em>" data-en="Get in <em>Touch</em>">راه‌های <em>ارتباط</em></h2>
+  <div class="contact-grid">
+    <a class="glass contact" href="mailto:nouripouria9@gmail.com"><b>✉</b><span data-fa="ایمیل اصلی" data-en="Primary Email">ایمیل اصلی</span><strong>nouripouria9@gmail.com</strong></a>
+    <a class="glass contact" href="mailto:nouripouria3@gmail.com"><b>✉</b><span data-fa="ایمیل جایگزین" data-en="Alternative Email">ایمیل جایگزین</span><strong>nouripouria3@gmail.com</strong><small data-fa="در صورت عدم دریافت پاسخ از ایمیل اصلی، از این نشانی استفاده کنید." data-en="Please use this address if you do not receive a response through my primary email.">در صورت عدم دریافت پاسخ از ایمیل اصلی، از این نشانی استفاده کنید.</small></a>
+    <a class="glass contact" href="tel:+989203620459"><b>☎</b><span data-fa="تلفن کاری" data-en="Business Phone">تلفن کاری</span><strong>+989203620459</strong></a>
+    <a class="glass contact" href="https://www.instagram.com/pouria_nouri_9/" target="_blank" rel="noopener noreferrer"><b>◎</b><span>Instagram</span><strong>@pouria_nouri_9</strong></a>
+    <a class="glass contact" href="https://github.com/nouripouria9-arch" target="_blank" rel="noopener noreferrer"><b>⌘</b><span>GitHub</span><strong>nouripouria9-arch</strong></a>
+    <a class="glass contact" href="https://www.linkedin.com/in/pouria-nouri-b16833203/" target="_blank" rel="noopener noreferrer"><b>in</b><span>LinkedIn</span><strong>Pouria Nouri</strong></a>
+    <a class="glass contact" href="https://t.me/nri_Pra" target="_blank" rel="noopener noreferrer"><b>➤</b><span data-fa="تلگرام حرفه‌ای" data-en="Professional Telegram">تلگرام حرفه‌ای</span><strong>@nri_Pra</strong></a>
+    <a class="glass contact" href="https://www.youtube.com/@pnouri-9" target="_blank" rel="noopener noreferrer"><b>▶</b><span>YouTube</span><strong>@pnouri-9</strong></a>
+    <a class="glass contact" href="https://t.me/pouria_nouri_9" target="_blank" rel="noopener noreferrer"><b>◉</b><span data-fa="کانال تلگرام" data-en="Telegram Channel">کانال تلگرام</span><strong>@pouria_nouri_9</strong></a>
+  </div>
+</section>
+</main>
+<footer>
+  <span>© <span id="year"></span> Pouria Nouri</span>
+  <span data-fa="ساخته‌شده با علاقه به فناوری و یادگیری" data-en="Built with curiosity for technology and learning">ساخته‌شده با علاقه به فناوری و یادگیری</span>
+  <a href="#home" aria-label="بازگشت به بالا">↑</a>
+</footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="js/script.js"></script></body></html>
+<script src="js/script.js"></script>
+</body>
+</html>
