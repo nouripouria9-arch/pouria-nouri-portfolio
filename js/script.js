@@ -1,18 +1,112 @@
 (() => {
- const root=document.documentElement,langBtn=document.getElementById('lang'),themeBtn=document.getElementById('theme'),menuBtn=document.getElementById('menu'),nav=document.getElementById('nav'),toast=document.getElementById('toast');
- let lang=localStorage.getItem('pn-language')||'fa',theme=localStorage.getItem('pn-theme')||'dark',toastTimer;
- const notify=(message)=>{toast.textContent=message;toast.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('show'),2200)};
- function setLanguage(next){lang=next==='en'?'en':'fa';root.lang=lang;root.dir=lang==='fa'?'rtl':'ltr';document.querySelectorAll('[data-fa][data-en]').forEach(el=>{el.innerHTML=el.dataset[lang]});langBtn.textContent=lang==='fa'?'EN':'FA';localStorage.setItem('pn-language',lang);document.title=lang==='fa'?'پوریا نوری | دانشجوی مهندسی هوش مصنوعی': 'Pouria Nouri | AI Engineering Student';}
- function setTheme(next){theme=next==='light'?'light':'dark';root.dataset.theme=theme;themeBtn.textContent=theme==='dark'?'☼':'☾';localStorage.setItem('pn-theme',theme)}
- langBtn.addEventListener('click',()=>setLanguage(lang==='fa'?'en':'fa'));themeBtn.addEventListener('click',()=>setTheme(theme==='dark'?'light':'dark'));
- menuBtn.addEventListener('click',()=>{nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(nav.classList.contains('open')))});
- nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
- document.getElementById('year').textContent=new Date().getFullYear();
- const sections=[...document.querySelectorAll('main section[id]')],links=[...nav.querySelectorAll('a')];
- const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.hash==='#'+entry.target.id))}}),{rootMargin:'-35% 0px -55% 0px'});
- sections.forEach(section=>observer.observe(section));
- function onScroll(){const max=document.documentElement.scrollHeight-innerHeight;document.getElementById('progress').style.width=(max>0?scrollY/max*100:0)+'%'}addEventListener('scroll',onScroll,{passive:true});onScroll();
- // Harmless keyboard Easter egg: type POURIA.
- let typed='';addEventListener('keydown',e=>{if(e.target.matches('input,textarea,[contenteditable=true]'))return;typed=(typed+e.key.toUpperCase()).slice(-6);if(typed==='POURIA'){notify(lang==='fa'?'همیشه در حال یادگیری ✦':'Always learning ✦');document.body.animate([{filter:'brightness(1)'},{filter:'brightness(1.25)'},{filter:'brightness(1)'}],{duration:700});typed=''}});
- setLanguage(lang);setTheme(theme);
+  const root = document.documentElement;
+  const langBtn = document.getElementById('lang');
+  const themeBtn = document.getElementById('theme');
+  const menuBtn = document.getElementById('menu');
+  const nav = document.getElementById('nav');
+  const toast = document.getElementById('toast');
+  let toastTimer;
+
+  const readPreference = (key, fallback) => {
+    try { return localStorage.getItem(key) || fallback; }
+    catch (_) { return fallback; }
+  };
+  const savePreference = (key, value) => {
+    try { localStorage.setItem(key, value); }
+    catch (_) { /* Storage may be disabled; the current session still works. */ }
+  };
+
+  let lang = readPreference('pn-language', 'fa') === 'en' ? 'en' : 'fa';
+  let theme = readPreference('pn-theme', 'dark') === 'light' ? 'light' : 'dark';
+
+  const notify = (message) => {
+    toast.textContent = message;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('show'), 2300);
+  };
+
+  function setLanguage(next) {
+    lang = next === 'en' ? 'en' : 'fa';
+    root.lang = lang;
+    root.dir = lang === 'fa' ? 'rtl' : 'ltr';
+    document.querySelectorAll('[data-fa][data-en]').forEach((element) => {
+      element.innerHTML = element.dataset[lang];
+    });
+    langBtn.textContent = lang === 'fa' ? 'EN' : 'FA';
+    langBtn.setAttribute('aria-label', lang === 'fa' ? 'Switch to English' : 'تغییر زبان به فارسی');
+    menuBtn.setAttribute('aria-label', lang === 'fa' ? 'باز کردن منو' : 'Open navigation menu');
+    document.title = lang === 'fa'
+      ? 'پوریا نوری | دانشجوی مهندسی کامپیوتر'
+      : 'Pouria Nouri | Computer Engineering Student';
+    savePreference('pn-language', lang);
+  }
+
+  function setTheme(next) {
+    theme = next === 'light' ? 'light' : 'dark';
+    root.dataset.theme = theme;
+    themeBtn.textContent = theme === 'dark' ? '☼' : '☾';
+    themeBtn.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'تغییر به پوسته تاریک');
+    savePreference('pn-theme', theme);
+  }
+
+  langBtn.addEventListener('click', () => setLanguage(lang === 'fa' ? 'en' : 'fa'));
+  themeBtn.addEventListener('click', () => setTheme(theme === 'dark' ? 'light' : 'dark'));
+
+  menuBtn.addEventListener('click', () => {
+    const isOpen = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(isOpen));
+  });
+
+  nav.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const sections = [...document.querySelectorAll('main section[id]')];
+  const navLinks = [...nav.querySelectorAll('a')];
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          navLinks.forEach((link) => {
+            link.classList.toggle('active', link.hash === '#' + entry.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-35% 0px -55% 0px' });
+    sections.forEach((section) => observer.observe(section));
+  }
+
+  function updateScrollProgress() {
+    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+    const percent = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+    document.getElementById('progress').style.width = percent + '%';
+  }
+  window.addEventListener('scroll', updateScrollProgress, { passive: true });
+  updateScrollProgress();
+
+  // Harmless Easter egg: type POURIA anywhere outside an editable field.
+  let typed = '';
+  window.addEventListener('keydown', (event) => {
+    if (event.target.matches('input, textarea, [contenteditable="true"]')) return;
+    typed = (typed + event.key.toUpperCase()).slice(-6);
+    if (typed === 'POURIA') {
+      notify(lang === 'fa' ? 'همیشه در حال یادگیری ✦' : 'Always learning ✦');
+      if (document.body.animate) {
+        document.body.animate(
+          [{ filter: 'brightness(1)' }, { filter: 'brightness(1.2)' }, { filter: 'brightness(1)' }],
+          { duration: 700 }
+        );
+      }
+      typed = '';
+    }
+  });
+
+  setLanguage(lang);
+  setTheme(theme);
 })();
