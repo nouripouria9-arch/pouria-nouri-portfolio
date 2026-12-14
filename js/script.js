@@ -107,6 +107,35 @@
     }
   });
 
+
+  // Load the optimized profile portrait. The original JPEG remains the fallback.
+  const profilePhoto = document.getElementById('profile-photo');
+  const portraitLink = document.getElementById('portrait-link');
+  if (profilePhoto && portraitLink) {
+    const photoParts = [
+      'assets/images/profile-photo-1.b64',
+      'assets/images/profile-photo-2.b64',
+      'assets/images/profile-photo-3.b64',
+      'assets/images/profile-photo-4.b64'
+    ];
+    Promise.all(photoParts.map(async (path) => {
+      const response = await fetch(path);
+      if (!response.ok) throw new Error('Portrait asset could not be loaded');
+      return (await response.text()).trim();
+    })).then((parts) => {
+      const binary = atob(parts.join(''));
+      const bytes = new Uint8Array(binary.length);
+      for (let index = 0; index < binary.length; index += 1) {
+        bytes[index] = binary.charCodeAt(index);
+      }
+      const imageUrl = URL.createObjectURL(new Blob([bytes], { type: 'image/webp' }));
+      profilePhoto.src = imageUrl;
+      portraitLink.href = imageUrl;
+    }).catch(() => {
+      // Keep the original JPEG visible if the optimized portrait cannot be loaded.
+    });
+  }
+
   setLanguage(lang);
   setTheme(theme);
 })();
