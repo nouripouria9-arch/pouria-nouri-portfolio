@@ -81,6 +81,8 @@
       });
     }, { rootMargin: '-35% 0px -55% 0px' });
     sections.forEach((section) => { section.classList.add('reveal'); observer.observe(section); });
+  } else {
+    sections.forEach((section) => section.classList.add('visible'));
   }
 
   const backToTop = document.getElementById('back-to-top');
@@ -95,10 +97,6 @@
   }
   window.addEventListener('scroll', updateScrollProgress, { passive: true });
   updateScrollProgress();
-
-  } else {
-    sections.forEach((section) => section.classList.add('visible'));
-  }
 
   // Copy email addresses with a secure-clipboard path and a browser fallback.
   document.querySelectorAll('[data-copy]').forEach((button) => {
